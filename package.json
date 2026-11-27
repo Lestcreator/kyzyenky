@@ -1,0 +1,1 @@
+{"name":"kyzyen-bot","private":true,"type":"module","main":"index.js","dependencies":{"@totallynotdavid/downloader":"^1.2.0","@xbibzlibrary/whatsbibz":"^2.1.0","pino":"^10.4.0","qrcode":"^1.5.4"}}
